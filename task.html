@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrap">
+
+    <div class="top-gradient"></div>
+    <h1 class="title">Application Form</h1>
+    <h2 class="section">General Questions</h2>
+    <label class="label">Proposed Insured’s Name:<br> <span>(Please use capital letters)</span></label>
+    <div class="grid-name"></div>
+
+    <div class="row">
+        <div class="col">
+            <label class="label">Birth Date:</label>
+            <input class="line-input" type="text" placeholder="dd / mm / yyyy">
+        </div>
+
+        <div class="col gender">
+            <label class="label">Gender:</label>
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <div class="col">
+            <label class="label">Passport no:</label>
+            <input class="line-input" type="text">
+        </div>
+    </div>
+
+    <label class="label">Address:</label>
+    <input class="line-input" type="text">
+
+    <div class="row">
+        <div class="col">
+            <label class="label">Phone Number:</label>
+            <input class="line-input" type="text">
+        </div>
+        
+        <div class="col">
+            <label class="label">Email Address:</label>
+            <input class="line-input" type="text">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <label class="label">ID Number:</label>
+            <input class="line-input" type="text">
+        </div>
+
+        <div class="col">
+            <label class="label">Social Security Number:</label>
+            <input class="line-input" type="text">
+        </div>
+    </div>
+
+    <div class="row status-row">
+        <label class="label">Status:</label>
+        <label><input type="radio" name="status"> Single</label>
+        <label><input type="radio" name="status"> Married</label>
+        <label><input type="radio" name="status"> Devored</label>
+        <label><input type="radio" name="status"> Others</label>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <label class="label">Occupation:</label>
+            <input class="line-input" type="text">
+        </div>
+
+        <div class="col">
+            <label class="label">Are you a retiree?</label>
+            <label><input type="radio" name="ret"> Yes</label>
+            <label><input type="radio" name="ret"> No</label>
+        </div>
+    </div>
+    
+    <div class="row-pers-details">
+        <h2 class="section">Personal Details</h2>
+        <label class="label">Name of Beneficiary:</label>
+        <input class="line-input" type="text">
+        <label class="label">Bank Account: (or ID number for confirmation only)</label>
+        <input class="line-input" type="text">
+        <label class="label">Name and Address of beneficiary's bank:</label>
+        <textarea class="textarea"></textarea>
+    </div>
+    
+
+    <div class="row triple">
+        <div class="triple-box">
+            Employee:
+            <label><input type="radio" name="emp"> Yes</label>
+            <label><input type="radio" name="emp"> No</label>
+            <div class="plan">
+                Plan Choice: <input type="text" class="small-line">
+            </div>
+        </div>
+
+        <div class="triple-box">
+            Spouse:
+            <label><input type="radio" name="sp"> Yes</label>
+            <label><input type="radio" name="sp"> No</label>
+            <div class="plan">
+                Plan Choice: <input type="text" class="small-line">
+            </div>
+        </div>
+
+        <div class="triple-box">
+            Children:
+            <label><input type="radio" name="child"> Yes</label>
+            <label><input type="radio" name="child"> No</label>
+            <div class="plan">
+                Plan Choice: <input type="text" class="small-line">
+            </div>
+        </div>
+    </div>
+
+    <div class="plans">
+        <div class="plan-box">
+            <label class="radio-title"><input type="radio" name="mainplan"> PLAN A</label>
+            <p>
+                Starting from $25 per week* <br>
+                (prices excl. VAT, activation fees apply) <br>
+                See more details on page 17
+            </p>
+        </div>
+
+        <div class="plan-box">
+            <label class="radio-title"><input type="radio" name="mainplan"> PLAN B
+                <span class="join">JOIN NOW!</span>
+            </label>
+            <p>
+                Starting from THB $21 per week* <br>
+                (prices excl. VAT) <br>
+                See more details on page 17
+            </p>
+        </div>
+    </div>
+
+    <h2 class="section">The Policy</h2>
+    <div class="row">
+        <div class="col">
+            <label class="label">Units:</label>
+            <input class="line-input" type="text">
+        </div>
+        <div class="col">
+            <label class="label">Annual Premium:</label>
+            <input class="line-input" type="text">
+        </div>
+    </div>
+
+    <div class="row pay-row">
+        <label class="label">Payment Mode:</label>
+        <label><input type="radio" name="pm"> Annual</label>
+        <label><input type="radio" name="pm"> Semi–Annual</label>
+        <label><input type="radio" name="pm"> Monthly PAT (complete PAT card)</label>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <label class="label">Cash with Application:</label>
+            <input class="line-input" type="text">
+        </div>
+        <div class="col">
+            <label class="label">Planned modal premium:</label>
+            <input class="line-input" type="text">
+        </div>
+    </div>
+
+    <div class="bottom-row">
+        <div class="terms">
+            <h3>Terms & Conditions</h3>
+            <p>
+                Improvement should be measured regularly and assessed in order for you
+                to know what's beneficial and what is not. This will help you
+                set new targets.
+            </p>
+        </div>
+
+        <div class="signature-area">
+            <label class="label">Signature:</label>
+            <div class="sign-box"></div>
+
+            <label class="label">Date:</label>
+            <input class="line-input" type="text">
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
